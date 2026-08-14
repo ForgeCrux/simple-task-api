@@ -1,0 +1,56 @@
+{
+  "microserviceId" : "6a7eb450254dc050c6999d33",
+  "mocks" : [ {
+    "id" : "d054d7ad-cc2d-4661-b081-efc6edf56263",
+    "microserviceId" : "6a7eb450254dc050c6999d33",
+    "specMetadataId" : "6a7eb473e3a11656ce5358d0",
+    "apiSpecName" : "Simple Task API",
+    "name" : "mock-simple-task-api",
+    "mockServiceName" : "mock-simple-task-api",
+    "mockServerUrl" : "https://forgesphere.probestack.io/mock-api/v1/api/mocks/mock-c8dfeab9",
+    "responseLatencyMs" : 0,
+    "mockUrl" : "mock-c8dfeab9",
+    "isPrivate" : true,
+    "delayMs" : 0,
+    "requestCount" : 2,
+    "createdAt" : "2026-08-14T06:25:03.259Z",
+    "updatedAt" : "2026-08-14T06:25:07.901Z",
+    "endpoints" : [ {
+      "id" : "cd93b4fa-3d5c-49e0-a895-b95bc5be6a1f",
+      "mockId" : "d054d7ad-cc2d-4661-b081-efc6edf56263",
+      "path" : "/tasks",
+      "method" : "GET",
+      "responseStatus" : 200,
+      "responseHeaders" : {
+        "Content-Type" : "application/json"
+      },
+      "responseBody" : "{\"page\":1,\"size\":20,\"totalElements\":42,\"totalPages\":3,\"content\":[{\"id\":\"a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11\",\"title\":\"Design new user onboarding\",\"description\":\"Create Figma designs and user stories.\",\"status\":\"IN_PROGRESS\",\"assigneeId\":\"c2d3e4f5-6789-0abc-def1-234567890abc\",\"dueDate\":\"2026-09-15T00:00:00.000+00:00\",\"createdAt\":\"2026-08-14T10:00:00Z\",\"updatedAt\":\"2026-08-14T12:30:00Z\"}]}",
+      "delayMs" : 0,
+      "isActive" : true,
+      "requestBodySample" : null,
+      "validationMode" : "NONE",
+      "validationSchema" : null,
+      "validateMethod" : true,
+      "createdAt" : "2026-08-14T06:25:03.285Z",
+      "updatedAt" : "2026-08-14T06:25:03.285Z"
+    }, {
+      "id" : "9faf0657-4b98-4838-b4b6-d2bd7ee2a0d0",
+      "mockId" : "d054d7ad-cc2d-4661-b081-efc6edf56263",
+      "path" : "/tasks/{taskId}",
+      "method" : "GET",
+      "responseStatus" : 200,
+      "responseHeaders" : {
+        "Content-Type" : "application/json"
+      },
+      "responseBody" : "{\"id\":\"a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11\",\"title\":\"Design new user onboarding\",\"description\":\"Create Figma designs and user stories.\",\"status\":\"IN_PROGRESS\",\"assigneeId\":\"c2d3e4f5-6789-0abc-def1-234567890abc\",\"dueDate\":\"2026-09-15T00:00:00.000+00:00\",\"createdAt\":\"2026-08-14T10:00:00Z\",\"updatedAt\":\"2026-08-14T12:30:00Z\"}",
+      "delayMs" : 0,
+      "isActive" : true,
+      "requestBodySample" : null,
+      "validationMode" : "NONE",
+      "validationSchema" : null,
+      "validateMethod" : true,
+      "createdAt" : "2026-08-14T06:25:03.295Z",
+      "updatedAt" : "2026-08-14T06:25:03.296Z"
+    } ]
+  } ]
+}

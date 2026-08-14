@@ -1,0 +1,103 @@
+{
+  "info" : {
+    "name" : "simple-task-api Postman Collection",
+    "description" : "A minimalist API to retrieve task data.\nNo authentication required.\n\n\nOpenAPI version: 1.0.0",
+    "schema" : "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth" : {
+    "type" : "bearer",
+    "bearer" : [ {
+      "key" : "token",
+      "value" : "{{accessToken}}",
+      "type" : "string"
+    } ]
+  },
+  "variable" : [ {
+    "key" : "baseUrl",
+    "value" : "https://api.example.com/v1",
+    "type" : "string",
+    "description" : "Override with the base URL of the deployed Apigee proxy."
+  }, {
+    "key" : "accessToken",
+    "value" : "",
+    "type" : "string"
+  }, {
+    "key" : "status",
+    "value" : "",
+    "type" : "string",
+    "description" : "Filter by status"
+  }, {
+    "key" : "assigneeId",
+    "value" : "",
+    "type" : "string",
+    "description" : "Filter by assignee (user ID)"
+  }, {
+    "key" : "page",
+    "value" : "",
+    "type" : "string",
+    "description" : "Page number"
+  }, {
+    "key" : "size",
+    "value" : "",
+    "type" : "string",
+    "description" : "Items per page"
+  }, {
+    "key" : "taskId",
+    "value" : "",
+    "type" : "string",
+    "description" : "The unique identifier of the task"
+  } ],
+  "item" : [ {
+    "name" : "List all tasks",
+    "request" : {
+      "method" : "GET",
+      "description" : "List all tasks\n\nResponses:\n- 200: Successful response\n- 400: Invalid request – e.g., malformed query parameters.\n- 500: Internal server error.",
+      "header" : [ ],
+      "url" : {
+        "raw" : "{{baseUrl}}/tasks?status={{status}}&assigneeId={{assigneeId}}&page={{page}}&size={{size}}",
+        "host" : [ "{{baseUrl}}" ],
+        "path" : [ "tasks" ],
+        "query" : [ {
+          "key" : "status",
+          "value" : "{{status}}",
+          "disabled" : true,
+          "description" : "Filter by status"
+        }, {
+          "key" : "assigneeId",
+          "value" : "{{assigneeId}}",
+          "disabled" : true,
+          "description" : "Filter by assignee (user ID)"
+        }, {
+          "key" : "page",
+          "value" : "{{page}}",
+          "disabled" : true,
+          "description" : "Page number"
+        }, {
+          "key" : "size",
+          "value" : "{{size}}",
+          "disabled" : true,
+          "description" : "Items per page"
+        } ]
+      }
+    },
+    "response" : [ ]
+  }, {
+    "name" : "Get a single task by ID",
+    "request" : {
+      "method" : "GET",
+      "description" : "Get a single task by ID\n\nResponses:\n- 200: Task found\n- 404: The requested resource was not found.\n- 500: Internal server error.",
+      "header" : [ ],
+      "url" : {
+        "raw" : "{{baseUrl}}/tasks/:taskId",
+        "host" : [ "{{baseUrl}}" ],
+        "path" : [ "tasks", ":taskId" ],
+        "variable" : [ {
+          "key" : "taskId",
+          "value" : "{{taskId}}",
+          "description" : "The unique identifier of the task"
+        } ]
+      }
+    },
+    "response" : [ ]
+  } ]
+}
